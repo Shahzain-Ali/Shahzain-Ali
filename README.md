@@ -16,15 +16,6 @@ I build AI agents, chatbots, and automation systems that eliminate repetitive wo
 
 ---
 
-## Client Projects
-
-| Project | What Was Built | Outcome |
-|---------|---------------|---------|
-| **Aviation Company** | Full business automation — booking, invoicing, customer communication, reporting | Entire workflow automated end-to-end |
-| **Hotel Booking Platform** | 7 n8n automation workflows for booking operations | 7 production workflows deployed |
-
----
-
 ## Featured Work
 
 ### AI Employee System
@@ -66,12 +57,17 @@ A structured, tiered guide to building autonomous AI Employees (Digital FTEs) �
 
 ---
 
-## Certifications & Education
+## Education
 
-- **Agentic & Robotic AI Engineering** — Governor House GIAIC, Karachi *(In Progress)*
-- **BS Computer Science** — Virtual University *(In Progress, 2024–2028)*
-- **Front-End Development** — Aptech (2023)
-- **Data Analytics & BI** — DigiSkills (2024)
+- **Agentic & Robotic AI Engineering** — Governor House GIAIC, Karachi *(2024 — 2026, In Progress)*
+- **BS Computer Science** — Virtual University of Pakistan *(2024 — 2028, In Progress)*
+
+## Certifications
+
+- **n8n Course: No Code AI Agent Builder** — Simplilearn *(May 2026)*
+- **Introduction to Model Context Protocol** — Anthropic *(2026)*
+- **Data Analytics & Business Intelligence** — DigiSkills *(2024)*
+- **Data Analysis** — JDC *(2025)*
 
 ---
 
