@@ -4,17 +4,29 @@
 
 Getting an AI agent to answer is the easy part. Shipping one that runs reliably inside a real business is the engineering.
 
-I build AI agents that work inside the tools a business already uses: they answer customers, book appointments, capture leads and sort incoming email. Anything sensitive waits for a person to approve it.
+I build AI agents that work in the apps a business already uses, like WhatsApp, Instagram, email and Sheets. Anything sensitive waits for a person to approve it.
 
 ## Featured work
 
-| Project | What it does | Status | Links |
-|---|---|---|---|
-| **WhatsApp AI Receptionist** | Answers a clinic's patients from its own information and books against live availability. Google ADK · FastAPI · Langfuse | Deployed | [Code](https://github.com/Shahzain-Ali/whatsapp-ai-receptionist) · [60-sec demo](https://youtube.com/shorts/2T1WsrpHt9Y) |
-| **Instagram Lead Capture** | Turns comments and DMs into stored leads with intent and contact details, Slack alerts and human handoff. n8n · OpenAI · PostgreSQL | Running (demo business) | [Code](https://github.com/Shahzain-Ali/instagram-lead-capture) |
-| **AI Tutor** | Agentic RAG tutor that answers only from its source book, with citations. OpenAI Agents SDK · Qdrant · RAGAS | Paused | [Code](https://github.com/Shahzain-Ali/agentive-solutions-book) · [Book](https://shahzain-ali.github.io/agentive-solutions-book/) |
-| **AI Employee** | Handles email, invoicing and WhatsApp across 7 MCP servers and 31 tools, with approval on sensitive actions. Python · MCP · Odoo | In progress | [Code](https://github.com/Shahzain-Ali/ai-employee-fte-system) · [Demo](https://youtu.be/3S7xZsd8644) |
-| **AutoInvoice** | Turns sheet, form or Excel rows into delivered PDF invoices in under a minute. OpenAI Agents SDK · FastAPI · n8n | Code | [Code](https://github.com/Shahzain-Ali/agentic-invoice-generator) |
+**WhatsApp AI Receptionist** · Deployed  
+Answers a clinic's patients from its own information and books appointments against live availability.  
+`Google ADK` `FastAPI` `Langfuse` · [Code](https://github.com/Shahzain-Ali/whatsapp-ai-receptionist) · [60-sec demo](https://youtube.com/shorts/2T1WsrpHt9Y)
+
+**Instagram Lead Capture** · Running (demo business)  
+Turns comments and DMs into stored leads with intent and contact details, Slack alerts and human handoff.  
+`n8n` `OpenAI` `PostgreSQL` · [Code](https://github.com/Shahzain-Ali/instagram-lead-capture)
+
+**AI Tutor** · Paused  
+Agentic RAG tutor that answers only from its source book, with citations.  
+`OpenAI Agents SDK` `Qdrant` `RAGAS` · [Code](https://github.com/Shahzain-Ali/agentive-solutions-book) · [Book](https://shahzain-ali.github.io/agentive-solutions-book/)
+
+**AI Employee** · In progress  
+Handles email, invoicing and WhatsApp across 7 MCP servers and 31 tools, with approval on sensitive actions.  
+`Python` `MCP` `Odoo` · [Code](https://github.com/Shahzain-Ali/ai-employee-fte-system) · [Demo](https://youtu.be/3S7xZsd8644)
+
+**AutoInvoice** · Open source  
+Turns sheet, form or Excel rows into delivered PDF invoices in under a minute.  
+`OpenAI Agents SDK` `FastAPI` `n8n` · [Code](https://github.com/Shahzain-Ali/agentic-invoice-generator)
 
 ## How I build
 
@@ -25,11 +37,11 @@ I build AI agents that work inside the tools a business already uses: they answe
 ## Stack
 
 **Agents & models:** OpenAI Agents SDK · Google ADK · Claude Agent SDK · MCP · OpenAI · Gemini · Claude · LiteLLM  
-**Knowledge, quality & safety:** Qdrant · pgvector · RAGAS · OpenAI Evals · DeepEval · Langfuse · LangSmith · guardrails · human approval  
-**Automation & backend:** n8n · Make · Python · FastAPI · Pydantic · PostgreSQL  
+**Knowledge, quality & safety:** Qdrant · pgvector · RAGAS · OpenAI Evals · DeepEval · Langfuse · LangSmith  
+**Automation & backend:** Python · FastAPI · Pydantic · PostgreSQL · n8n · Make  
 **Ship:** Docker · GitHub Actions · Render · Oracle Cloud · Vercel · Next.js · Streamlit
 
-Full stack by layer, with the project each tool runs in: [portfolio](https://shahzainaliportfolio-website-vert.vercel.app/#stack-sec)
+Full stack by layer, and where each tool is used: [see the portfolio](https://shahzainaliportfolio-website-vert.vercel.app/#stack-sec)
 
 ## Credentials
 
