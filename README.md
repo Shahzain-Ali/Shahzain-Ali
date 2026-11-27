@@ -45,8 +45,15 @@ Full stack by layer, and where each tool is used: [see the portfolio](https://sh
 
 ## Credentials
 
-**Certifications:** [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/KJ0IE8X13N23) · [Introduction to Model Context Protocol, Anthropic](https://verify.skilljar.com/c/2mcwx8ducf8j) · n8n: No Code AI Agent Builder, Simplilearn · Data Analytics & Business Intelligence, DigiSkills  
-**Education:** Agentic AI Architect, GIAIC (in progress) · BS Computer Science, Virtual University of Pakistan (expected 2028)
+**Certifications**
+- **Google AI Professional Certificate** · Google, Coursera · Nov 2026 · [Verify](https://coursera.org/verify/professional-cert/KJ0IE8X13N23)
+- **Introduction to Model Context Protocol** · Anthropic · May 2026 · [Verify](https://verify.skilljar.com/c/2mcwx8ducf8j)
+- **n8n: No Code AI Agent Builder** · Simplilearn · May 2026 · [View certificate](https://shahzainaliportfolio-website-vert.vercel.app/certificates/simplilearn-n8n-ai-agent-builder.pdf)
+- **Data Analytics & Business Intelligence** · DigiSkills · Oct 2024 · [Verify](https://digiskills.pk/verify) (ID 3YUPKWUMK)
+
+**Education**
+- **Agentic AI Architect** · GIAIC · 2024 – present
+- **BS Computer Science** · Virtual University of Pakistan · expected 2028
 
 ## Work with me
 
