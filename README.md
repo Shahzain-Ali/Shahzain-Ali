@@ -1,91 +1,43 @@
-# Hi, I'm Shahzain Ali
+# Shahzain Ali
 
-**AI Automation Developer** based in Karachi, Pakistan.
+**AI Automation Engineer** · Karachi, Pakistan (UTC+5) · Agentive Solutions
 
-I build AI agents, chatbots, and automation systems that eliminate repetitive work — so businesses can focus on what actually matters.
+Getting an AI agent to answer is the easy part. Shipping one that runs reliably inside a real business is the engineering.
 
----
+I build AI agents that work inside the tools a business already uses: they answer customers, book appointments, capture leads and sort incoming email. Anything sensitive waits for a person to approve it.
 
-## What I Build
+## Featured work
 
-- **AI Agents** — autonomous systems that think, decide, and act without human intervention
-- **Business Workflow Automation** — end-to-end automation using n8n and custom pipelines
-- **AI Chatbots** — real-time streaming chatbots powered by LLMs
-- **MCP Servers** — custom Model Context Protocol servers for AI tool integration
-- **Invoice & Document Automation** — data extraction, processing, and delivery in seconds
+| Project | What it does | Status | Links |
+|---|---|---|---|
+| **WhatsApp AI Receptionist** | Answers a clinic's patients from its own information and books against live availability. Google ADK · FastAPI · Langfuse | Deployed | [Code](https://github.com/Shahzain-Ali/whatsapp-ai-receptionist) · [60-sec demo](https://youtube.com/shorts/2T1WsrpHt9Y) |
+| **Instagram Lead Capture** | Turns comments and DMs into stored leads with intent and contact details, Slack alerts and human handoff. n8n · OpenAI · PostgreSQL | Running (demo business) | [Code](https://github.com/Shahzain-Ali/instagram-lead-capture) |
+| **AI Tutor** | Agentic RAG tutor that answers only from its source book, with citations. OpenAI Agents SDK · Qdrant · RAGAS | Paused | [Code](https://github.com/Shahzain-Ali/agentive-solutions-book) · [Book](https://shahzain-ali.github.io/agentive-solutions-book/) |
+| **AI Employee** | Handles email, invoicing and WhatsApp across 7 MCP servers and 31 tools, with approval on sensitive actions. Python · MCP · Odoo | In progress | [Code](https://github.com/Shahzain-Ali/ai-employee-fte-system) · [Demo](https://youtu.be/3S7xZsd8644) |
+| **AutoInvoice** | Turns sheet, form or Excel rows into delivered PDF invoices in under a minute. OpenAI Agents SDK · FastAPI · n8n | Code | [Code](https://github.com/Shahzain-Ali/agentic-invoice-generator) |
 
----
+## How I build
 
-## Featured Work
+- **Define the limits first:** what the agent may do on its own, where its facts come from, and what must wait for a person.
+- **The model owns the words, the data owns the facts.**
+- **Every run is traceable,** so when something fails you can see what happened and where.
 
-### AI Employee System
-An autonomous AI agent managing email, social media (5 platforms), and accounting — with human approval for sensitive actions.
-- **7 MCP Servers** | **31 Tools** | **17 Agent Skills**
-- Architecture: Perception → Reasoning → Action
-- Stack: Python · Claude Code · MCP Servers · Streamlit · PostgreSQL · Playwright · Docker
-- [View Repository](https://github.com/Shahzain-Ali/ai-employee-fte-system)
+## Stack
 
-### Agentic Invoice Generator
-Fully automated invoice pipeline — from raw data to delivered PDF.
-- **less than 1 minute* per invoice, zero manual steps
-- Accepts: Web forms · Google Sheets · Excel
-- Stack: Python · FastAPI · OpenAI Agents SDK · Streamlit · n8n
-- [View Repository](https://github.com/Shahzain-Ali/agentic-invoice-generator)
+**Agents & models:** OpenAI Agents SDK · Google ADK · Claude Agent SDK · MCP · OpenAI · Gemini · Claude · LiteLLM  
+**Knowledge, quality & safety:** Qdrant · pgvector · RAGAS · OpenAI Evals · DeepEval · Langfuse · LangSmith · guardrails · human approval  
+**Automation & backend:** n8n · Make · Python · FastAPI · Pydantic · PostgreSQL  
+**Ship:** Docker · GitHub Actions · Render · Oracle Cloud · Vercel · Next.js · Streamlit
 
-### Agentic Todo Evolution
-Full-stack task management app — evolved from console to web with auth, AI chatbot, and modern UI.
-- Stack: Python · FastAPI · Next.js · TypeScript · PostgreSQL
-- [View Repository](https://github.com/Shahzain-Ali/agentic-todo-evolution)
+Full stack by layer, with the project each tool runs in: [portfolio](https://shahzainaliportfolio-website-vert.vercel.app/#stack-sec)
 
-### AI Employee Blueprint
-A structured, tiered guide to building autonomous AI Employees (Digital FTEs) — from foundation to production-grade deployment.
-- [View Repository](https://github.com/Shahzain-Ali/ai-employee-blueprint)
+## Credentials
 
----
+**Certifications:** [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/KJ0IE8X13N23) · [Introduction to Model Context Protocol, Anthropic](https://verify.skilljar.com/c/2mcwx8ducf8j) · n8n: No Code AI Agent Builder, Simplilearn · Data Analytics & Business Intelligence, DigiSkills  
+**Education:** Agentic AI Architect, GIAIC (in progress) · BS Computer Science, Virtual University of Pakistan (expected 2028)
 
-## Tech Stack
+## Work with me
 
-**AI & Automation:** Python · OpenAI Agents SDK · MCP Servers · n8n · LLMs · Prompt Engineering
+Open to freelance projects, agency partnerships and remote engineering roles. Comfortable across European and US-East hours.
 
-**Backend:** FastAPI · PostgreSQL · Docker
-
-**Frontend:** Next.js · TypeScript · Tailwind CSS · Streamlit
-
-**Tools:** Claude Code · Git · GitHub
-
-**Development Approach:** SpecKit Plus · Spec-Driven Development
-
----
-
-## Education
-
-- **Agentic & Robotic AI Engineering** — Governor House GIAIC, Karachi *(2024 — 2026, In Progress)*
-- **BS Computer Science** — Virtual University of Pakistan *(2024 — 2028, In Progress)*
-
-## Certifications
-
-- **n8n Course: No Code AI Agent Builder** — Simplilearn *(May 2026)*
-- **Introduction to Model Context Protocol** — Anthropic *(2026)*
-- **Data Analytics & Business Intelligence** — DigiSkills *(2024)*
-- **Data Analysis** — JDC *(2025)*
-
----
-
-## Why Work With Me
-
-- I've delivered AI automation for real clients across different industries
-- I build systems that actually work in production — not just demos
-- I understand the business side, not just the code
-- Clean documentation, structured repos, clear communication
-- Available for freelance projects, remote work, or on-site
-
----
-
-## Let's Connect
-
-- **Email:** enshahzainali110@gmail.com
-- **LinkedIn:** [Shahzain Ali](https://www.linkedin.com/in/shahzain-ali1)
-- **GitHub:** You're already here
-
-**Open to freelance projects, remote roles, and collaboration.**
-Have a project in mind? Let's talk.
+[Portfolio](https://shahzainaliportfolio-website-vert.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shahzain-ali1) · [YouTube](https://www.youtube.com/@SolutionsWithShahzain) · enshahzainali110@gmail.com
