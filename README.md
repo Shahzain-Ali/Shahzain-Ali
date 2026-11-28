@@ -20,9 +20,9 @@ Turns comments and DMs into stored leads with intent and contact details, Slack 
 Agentic RAG tutor that answers only from its source book, with citations.  
 `OpenAI Agents SDK` `Qdrant` `RAGAS` · [Code](https://github.com/Shahzain-Ali/agentive-solutions-book) · [Book](https://shahzain-ali.github.io/agentive-solutions-book/)
 
-**AI Employee** · In progress  
-Handles email, invoicing and WhatsApp across 7 MCP servers and 31 tools, with approval on sensitive actions.  
-`Python` `MCP` `Odoo` · [Code](https://github.com/Shahzain-Ali/ai-employee-fte-system) · [Demo](https://youtu.be/3S7xZsd8644)
+**AI Employee** · v1.0 released  
+Turns an invoice request email into an Odoo invoice, emails the PDF back and alerts the team on WhatsApp. Payments and unknown contacts wait for approval.  
+`Claude Code` `MCP` `Odoo` · [Code](https://github.com/Shahzain-Ali/ai-employee-fte-system) · [Demo](https://youtu.be/3S7xZsd8644)
 
 **AutoInvoice** · Open source  
 Turns sheet, form or Excel rows into delivered PDF invoices in under a minute.  
@@ -33,6 +33,7 @@ Turns sheet, form or Excel rows into delivered PDF invoices in under a minute.
 - **Define the limits first:** what the agent may do on its own, where its facts come from, and what must wait for a person.
 - **The model owns the words, the data owns the facts.**
 - **Every run is traceable,** so when something fails you can see what happened and where.
+- **Logic is tested:** the core rules (slot booking, approvals, invoice validation) have unit tests that run on every push.
 
 ## Stack
 
