@@ -1,6 +1,6 @@
 # Shahzain Ali
 
-**AI Automation Engineer** · Karachi, Pakistan (UTC+5) · Agentive Solutions
+**AI Automation Engineer** · Founder, Agentive Solutions · Karachi, Pakistan (UTC+5)
 
 Getting an AI agent to answer is the easy part. Shipping one that runs reliably inside a real business is the engineering.
 
