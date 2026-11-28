@@ -16,17 +16,17 @@ Answers a clinic's patients from its own information and books appointments agai
 Turns comments and DMs into stored leads with intent and contact details, Slack alerts and human handoff.  
 `n8n` `OpenAI` `PostgreSQL` · [Code](https://github.com/Shahzain-Ali/instagram-lead-capture)
 
-**AI Tutor** · Paused  
-Agentic RAG tutor that answers only from its source book, with citations.  
-`OpenAI Agents SDK` `Qdrant` `RAGAS` · [Code](https://github.com/Shahzain-Ali/agentive-solutions-book) · [Book](https://shahzain-ali.github.io/agentive-solutions-book/)
-
-**AI Employee** · v1.0 released  
+**AI Employee** · v1.0 · local demo  
 Turns an invoice request email into an Odoo invoice, emails the PDF back and alerts the team on WhatsApp. Payments and unknown contacts wait for approval.  
 `Claude Code` `MCP` `Odoo` · [Code](https://github.com/Shahzain-Ali/ai-employee-fte-system) · [Demo](https://youtu.be/3S7xZsd8644)
 
 **AutoInvoice** · Open source  
 Turns sheet, form or Excel rows into delivered PDF invoices in under a minute.  
 `OpenAI Agents SDK` `FastAPI` `n8n` · [Code](https://github.com/Shahzain-Ali/agentic-invoice-generator)
+
+**AI Tutor** · Paused  
+Agentic RAG tutor that answers only from its source book, with citations.  
+`OpenAI Agents SDK` `Qdrant` `RAGAS` · [Code](https://github.com/Shahzain-Ali/agentive-solutions-book) · [Book](https://shahzain-ali.github.io/agentive-solutions-book/)
 
 ## How I build
 
